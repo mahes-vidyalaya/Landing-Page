@@ -144,7 +144,7 @@
   <div class="testimonials">
     <div class="testimonial">
       <p>
-        6 students successfully qualified the National Mathematics
+        Six students successfully qualified the National Mathematics
         Talent Contest (NMTC).
       </p>
     </div>
@@ -156,7 +156,7 @@
     </div>
     <div class="testimonial">
       <p>
-        One student secured State Rank 12 in the TALLENTEX examination.
+        Our student secured State Rank 12 in the TALLENTEX examination 2025.
       </p>
     </div>
     <div class="testimonial">
@@ -167,6 +167,90 @@
     </div>
   </div>
 </section>
+
+
+<section class="section gray">
+  <h2>Student Testimonials</h2>
+
+  <div class="testimonial-carousel">
+
+    <button class="carousel-btn prev">‹</button>
+
+  <div class="testimonial-card">
+      <img src="images/student1.png" alt="Student testimonial">
+      <div class="testimonial-content">
+        <p>
+          “The classes focused on logical shortcuts and structured thinking.
+          I learned how to approach challenging problems efficiently.”
+        </p>
+        <span>— Ashwanth (NMTC Qualified)</span>
+      </div>
+    </div>
+
+    <div class="testimonial-card active">
+      <img src="images/student6.png" alt="Student testimonial">
+      <div class="testimonial-content">
+        
+        <p>
+          “The focus on advanced logic and strategic problem-solving played
+          a key role in my performance in competitive examinations.”
+        </p>
+        <span>— Santhoshkanna K (State Rank 12, TALLENTEX)</span>
+      </div>
+    </div>
+
+    <div class="testimonial-card">
+      <img src="images/student2.png" alt="Student testimonial">
+      <div class="testimonial-content">
+        <p>
+          “We were taught smart strategies and alternate methods that helped
+          solve complex questions with clarity and speed.”
+        </p>
+        <span>— Indushree K (NMTC Qualified)</span>
+      </div>
+    </div>
+
+    <div class="testimonial-card">
+      <img src="images/student3.png" alt="Student testimonial">
+      <div class="testimonial-content">
+        <p>
+          “The problem-solving techniques taught in class helped me think
+          beyond standard textbook methods.”
+        </p>
+        <span>— Theejith (NMTC Qualified)</span>
+      </div>
+    </div>
+
+    <div class="testimonial-card">
+      <img src="images/student4.png" alt="Student testimonial">
+      <div class="testimonial-content">
+        <p>
+          “Advanced reasoning techniques and regular challenging problems
+          improved my analytical thinking significantly.”
+        </p>
+        <span>— Saad Nabi (NMTC Qualified)</span>
+      </div>
+    </div>
+
+    <div class="testimonial-card">
+      <img src="images/student5.png" alt="Student testimonial">
+      <div class="testimonial-content">
+        <p>
+          “Learning multiple approaches to a single problem helped me
+          identify the most efficient solution.”
+        </p>
+        <span>— Lakshana (NMTC Qualified)</span>
+      </div>
+    </div>
+
+  
+
+    <button class="carousel-btn next">›</button>
+
+  </div>
+</section>
+
+
 
 
 <section class="section">
@@ -218,6 +302,23 @@
 </section>
 
 
+<section class="section gray">
+  <h2>Location</h2>
+
+  <p>
+    Currently offline classes are being held at Bhel Township.
+  </p>
+
+  <div class="map-container">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15677.76416483021!2d78.79488955!3d10.7774934!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3baaf2d53c585351%3A0xba2b7f114c317737!2sBHEL%20Tiruchy%20Township%2C%20Kailasapuram%2C%20Thiruverumbur%2C%20Tamil%20Nadu%20620014!5e0!3m2!1sen!2sin!4v1767367931972!5m2!1sen!2sin"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+      allowfullscreen>
+    </iframe>
+  </div>
+</section>
+
 
 
 <!-- FAQ -->
@@ -226,12 +327,20 @@
 <!-- CONTACT -->
 <section id="contact" class="contact">
   <h2>Enquire Now</h2>
-  <p class="contact-text">
-    For admissions, batch availability, and academic guidance:
-  </p>
   <a href="tel:8792783344" class="btn-primary">
     📞 Call / WhatsApp: 8792783344
   </a>
+  <p class="contact-text">
+   
+  </p>
+  <p class="contact-text">
+    For admissions, batch availability, and academic guidance:
+  </p>
+  <a href="mahesvidyalaya@gmail.com" class="btn-primary">
+    Email: mahesvidyalaya@gmail.com
+  </a>
+
+
 <p style="margin-top: 25px; font-size: 0.95rem;">
   Follow us for academic updates and sample classes:<br>
   <a href="https://in.linkedin.com/in/maheswari-v-67687626b" target="_blank">
@@ -252,6 +361,32 @@
 
 <!-- FLOATING WHATSAPP -->
 <a href="https://wa.me/918792783344" class="whatsapp">💬</a>
+
+
+
+<script>
+  const cards = document.querySelectorAll('.testimonial-card');
+  const prev = document.querySelector('.carousel-btn.prev');
+  const next = document.querySelector('.carousel-btn.next');
+  let index = 0;
+
+  function showCard(i) {
+    cards.forEach(card => card.classList.remove('active'));
+    cards[i].classList.add('active');
+  }
+
+  prev.addEventListener('click', () => {
+    index = (index - 1 + cards.length) % cards.length;
+    showCard(index);
+  });
+
+  next.addEventListener('click', () => {
+    index = (index + 1) % cards.length;
+    showCard(index);
+  });
+</script>
+
+
 
 </body>
 </html>
